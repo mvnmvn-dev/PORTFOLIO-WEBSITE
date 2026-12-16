@@ -29,8 +29,7 @@ Then open the local URL shown by the command.
 ## Before publishing
 
 - Add a real, clear photo to the About section.
-- The five featured case-study cards use the supplied screenshots with CSS grayscale/contrast and pixelated image rendering; clicking one opens its full-size original. The `.jpg` image copies are byte-identical to the supplied `.png`-named JPEG files so static hosting can identify them correctly.
-- The homepage focuses on three selected projects. Keep additional repositories on GitHub until each has a screenshot, status, README, and clear contribution summary.
+- The homepage highlights three screenshot-backed projects first, then keeps the remaining projects visible in a quieter supporting section. Add screenshots and fuller details to supporting projects as they are ready.
 - Review every screenshot for names, account details, addresses, and safety or operational data; replace or redact anything that should not be public before publishing.
 - Re-verify each live deployment URL and label unavailable projects as case studies, prototypes, or source-code-only projects; the iPhone showcase is an unofficial concept, not affiliated with Apple.
 - Confirm the email address, support terms, and ownership terms.

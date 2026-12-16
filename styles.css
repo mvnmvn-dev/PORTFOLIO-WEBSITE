@@ -240,6 +240,15 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .project-case-study-content h4 { margin: 0 0 4px; font: 700 14px var(--font-heading); }
 .project-case-study-content p { max-width: none; margin: 0; color: var(--soft); font-size: 14px; }
 
+/* Supporting projects remain visible without competing with the main highlights. */
+.secondary-projects { margin-top: 88px; padding-top: 72px; border-top: 1px solid var(--border); }
+.secondary-projects .project-repo-intro { margin-bottom: 48px; }
+.secondary-projects .project-card-secondary { grid-template-columns: .78fr 1.22fr; padding-top: 18px; }
+.secondary-projects .project-card-secondary.project-card-reverse { grid-template-columns: 1.22fr .78fr; }
+.secondary-projects .project-card-secondary .project-visual { min-height: 280px; }
+.secondary-projects .project-card-secondary .project-body h3 { font-size: clamp(1.35rem, 2.2vw, 1.8rem); margin-top: 20px; }
+.secondary-projects .project-card-secondary .project-body { padding-top: 10px; }
+
 /* ---------- Services and process ---------- */
 .service-grid { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--border); }
 .service { padding: 24px 24px 10px 0; border-right: 1px solid var(--border); min-height: 200px; }
@@ -433,6 +442,8 @@ details p { max-width: 620px; color: var(--soft); font-size: 14px; margin: 0 28p
   .project-textual { min-height: 300px; }
   .project-body { padding: 24px 0 0; }
   .project-body h3 { margin-top: 22px; }
+  .secondary-projects { margin-top: 64px; padding-top: 56px; }
+  .secondary-projects .project-card-secondary, .secondary-projects .project-card-secondary.project-card-reverse { display: flex; flex-direction: column; }
   .about-intro { display: block; }
   .about-portrait { width: min(100%, 320px); margin-bottom: 36px; }
   .about-intro-copy { padding-left: 0; }

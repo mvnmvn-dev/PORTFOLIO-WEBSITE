@@ -23,3 +23,7 @@
 - Rename image files whose extensions do not match their actual formats.
 - Review screenshots for private, personal, or security-sensitive data.
 - Run a final mobile, keyboard, reduced-motion, and external-link check on the deployed site.
+
+## Follow-up correction
+
+The homepage now keeps the complete project list. LACS, OSAS, and Oxford Suites remain the main highlighted projects. Faci-Admin and the iPhone concept are restored as secondary screenshot-backed projects, followed by the additional GitHub projects without screenshots. The secondary projects use lighter visual treatment so the strongest evidence remains easy to find.
