@@ -208,7 +208,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .project-visual-image { min-height: 0; height: auto; align-self: center; background: var(--project-image-bg); }
 .project-screenshot-link { display: block; width: 100%; line-height: 0; }
 .project-screenshot-link:focus-visible { outline: 3px solid var(--text); outline-offset: 4px; }
-.project-screenshot { display: block; width: 100%; height: auto; object-fit: contain; object-position: center; filter: var(--screenshot-filter); image-rendering: pixelated; }
+.project-screenshot { display: block; width: 100%; height: auto; object-fit: contain; object-position: center; filter: var(--screenshot-filter); }
 .project-textual { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: 34px; background: var(--project-text-bg); }
 .project-textual:before { content: ''; position: absolute; inset: 22px; border: 1px solid var(--project-frame); pointer-events: none; }
 .project-textual .visual-kicker, .project-textual strong, .project-textual .visual-note { position: relative; }

@@ -223,9 +223,8 @@ if (manilaTime) {
   window.setInterval(updateManilaTime, 1_000);
 }
 
-// GitHub activity: April 1 to October 31, 2026. October is year to date,
-// so the calendar stops at today's date until the month is complete.
-const GITHUB_RANGE = { start: '2026-04-01', end: '2026-10-31', year: 2026, label: 'April to October 2026' };
+// GitHub activity: April 1 to December 31, 2026. The display stops at today's date.
+const GITHUB_RANGE = { start: '2026-04-01', end: '2026-12-31', year: 2026, label: 'April to December 2026' };
 const GITHUB_LEVELS = [0, 1, 2, 3, 4].map((level) => `var(--contrib-level-${level})`);
 const MONTH_LABELS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
@@ -313,7 +312,7 @@ function renderContributionGraph(container, username, weeks) {
       <div class="contrib-grid">${cells}</div>
     </div>
     <div class="contrib-meta">
-      <span>${total} contribution${total === 1 ? '' : 's'}, Apr–Oct 2026</span>
+      <span>${total} contribution${total === 1 ? '' : 's'}, Apr–Dec 2026</span>
       <div class="contrib-legend" aria-hidden="true">
         <span>Less</span>
         ${GITHUB_LEVELS.map((color) => `<i style="background:${color}"></i>`).join('')}

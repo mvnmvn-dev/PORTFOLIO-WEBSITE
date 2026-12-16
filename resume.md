@@ -1,10 +1,10 @@
 # John Mervin Agno
 
-## Web & Systems Developer · JONO Projects
+## Junior Web & Systems Developer · JONO Projects
 
 I build websites, business systems, and practical digital tools that make everyday work simpler.
 
-**Availability:** Open to freelance projects and full-time roles.
+**Availability:** Open to junior developer roles and freelance projects.
 
 ## Focus
 
@@ -32,11 +32,10 @@ Understand the goal → Plan the priorities → Build and test → Deliver with 
 **Databases & APIs:** MySQL · PostgreSQL · REST APIs  
 **Mobile:** Dart · Flutter  
 **Workflows:** Role-based access · Workflow design  
-**Development practices:** SDLC · CI/CD  
+**Development practices:** SDLC · Responsive design · Role-based access  
 **AI / ML:** Assistive automation · Practical classification  
 **Version control:** GitHub  
 **Infrastructure & deployment:** Docker · Vercel · Render · Railway · VPS  
-**AI & developer tools:** Claude · Manus · Cursor · Antigravity · OpenClaw  
 **Design:** Figma
 
 ## Education & academic highlights

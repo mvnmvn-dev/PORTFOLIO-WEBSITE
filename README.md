@@ -24,19 +24,19 @@ Then open the local URL shown by the command.
 
 - `index.html`, `styles.css`, `script.js` — the site.
 - `og-image.png` — social sharing preview (1200×630). `og-image.svg` is the editable source.
-- `resume.md` — downloadable résumé. Replace with a PDF when ready.
+- `resume.md` — résumé source. Export a one-page PDF as `resume.pdf` before publishing.
 
 ## Before publishing
 
 - Add a real, clear photo to the About section.
 - The five featured case-study cards use the supplied screenshots with CSS grayscale/contrast and pixelated image rendering; clicking one opens its full-size original. The `.jpg` image copies are byte-identical to the supplied `.png`-named JPEG files so static hosting can identify them correctly.
-- The seven additional public-repository cards are intentionally text-only with screenshot placeholders. Add the screenshots when ready; keep the same monochrome treatment and review them for private or sensitive information before publishing.
+- The homepage focuses on three selected projects. Keep additional repositories on GitHub until each has a screenshot, status, README, and clear contribution summary.
 - Review every screenshot for names, account details, addresses, and safety or operational data; replace or redact anything that should not be public before publishing.
-- Re-verify each live deployment URL and status before publishing; the iPhone showcase is an unofficial concept, not affiliated with Apple.
+- Re-verify each live deployment URL and label unavailable projects as case studies, prototypes, or source-code-only projects; the iPhone showcase is an unofficial concept, not affiliated with Apple.
 - Confirm the email address, support terms, and ownership terms.
-- Add a LinkedIn link to the Contact section if you maintain a profile.
+- Add a LinkedIn link to the Contact section if you maintain a profile. Make the hiring contact path easy to find.
 - Once the final domain is set, add `og:url`, a canonical link, and an absolute `og:image` URL in `index.html`.
 
 ## GitHub activity
 
-The About section shows public contributions from April 1 to October 31, 2026 for both GitHub profiles, using the jogruber contributions API. October is year to date, so the calendar stops at today until the month ends. If the API is unavailable, each calendar falls back to a link to the profile.
+The About section shows public contributions from April 1 to December 31, 2026 for both GitHub profiles, using the jogruber contributions API. The calendar stops at today. If the API is unavailable, each calendar falls back to a link to the profile.
